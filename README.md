@@ -5,7 +5,7 @@
 📍 Open to on-site, hybrid, remote & relocation
 
 I turn messy, complex datasets into clear, decision-ready insights with reproducible Python, R and SQL workflows.
-Background: 8+ years of experimental research with behavioural, eye-tracking and EEG data, mixed-effects models and end-to-end project ownership.
+Background: 5+ years of experimental research with behavioural, eye-tracking and EEG data, mixed-effects models and end-to-end project ownership.
 New end-to-end data projects are added regularly.
 
 **Tools:** Python · R · SQL · Excel · PowerPoint · Statistics
@@ -23,4 +23,3 @@ New end-to-end data projects are added regularly.
 
 ---
 
-📫 [LinkedIn](https://linkedin.com/in/YOUR-PROFILE) · [Email](mailto:you@example.com) · [CV](LINK)
