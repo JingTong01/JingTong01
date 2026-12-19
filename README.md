@@ -16,7 +16,7 @@ New end-to-end data projects are added regularly.
 
 | Project | What it shows | Stack | Status |
 |---|---|---|---|
-| [Subscription Lifecycle and Churn Analysis](https://github.com/JingTong01/subscription-lifecycle-churn-analysis) | Analysing real subscription data to find when subscribers churn, which segments are most at risk, and how early declining engagement signals churn, with retention recommendations | Python, SQL，Power BI | 🚧 Ongoing |
+| [Subscription Lifecycle and Churn Analysis](https://github.com/JingTong01/subscription-lifecycle-churn-analysis) | Analysing real subscription data to find when subscribers churn, which segments are most at risk, and how early declining engagement signals churn, with retention recommendations | Python, SQL，Power BI | ✅ Done |
 | [LLM Analytics Agent: Automated A/B Test Reporting](https://github.com/JingTong01/REPO-NAME) | LLM agent (Claude API, tool use) that analyses a randomized email experiment end to end and writes the report: SRM and balance checks, bootstrap CIs, break-even profit. All statistics come from tested code, cross-checked against statsmodels | Python, SQL, Claude API, Statistics | ✅ Done |
 | [Email Campaign A/B Test](https://github.com/JingTong01/email-campaign-ab-test) | Which email strategy drives sales? A/B test of two campaigns (64,000 customers): measured incremental sales and recommended the most profitable sending rule | Python, SQL, Statistics | ✅ Done |
 | [University Research Ranking Prototype](https://github.com/JingTong01/university-ranking_Germany) | Ranked 59 German universities using OpenAlex data; quantified rank uncertainty with 14 scenarios and 5,000 Monte Carlo simulations | Python, SQL, Excel | ✅ Done |
